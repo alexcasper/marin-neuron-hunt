@@ -1,0 +1,169 @@
+{
+ "L57-N3872": {
+  "pos": [
+   {
+    "act": 274.0,
+    "token": "\u0120of",
+    "pos": 413,
+    "context": "ABSENT"
+   },
+   {
+    "act": 274.0,
+    "token": "citation",
+    "pos": 1051,
+    "context": "ABSENT"
+   },
+   {
+    "act": 266.0,
+    "token": "By",
+    "pos": 502,
+    "context": "ABSENT"
+   },
+   {
+    "act": 264.0,
+    "token": "\u0120repaired",
+    "pos": 435,
+    "context": "ABSENT"
+   },
+   {
+    "act": 264.0,
+    "token": "\u0120with",
+    "pos": 423,
+    "context": "ABSENT"
+   }
+  ],
+  "neg": []
+ },
+ "L63-N11058": {
+  "pos": [
+   {
+    "act": 10368.0,
+    "token": ",",
+    "pos": 442,
+    "context": "ABSENT"
+   },
+   {
+    "act": 10176.0,
+    "token": "972",
+    "pos": 1867,
+    "context": "ABSENT"
+   },
+   {
+    "act": 10176.0,
+    "token": "996",
+    "pos": 1781,
+    "context": "ABSENT"
+   },
+   {
+    "act": 10112.0,
+    "token": "234",
+    "pos": 892,
+    "context": "ABSENT"
+   },
+   {
+    "act": 9984.0,
+    "token": "340",
+    "pos": 1086,
+    "context": "ABSENT"
+   }
+  ],
+  "neg": [
+   {
+    "act": -498.0,
+    "token": "\u0120of",
+    "pos": 951,
+    "context": "ABSENT"
+   },
+   {
+    "act": -496.0,
+    "token": "\u0120great",
+    "pos": 205,
+    "context": "ABSENT"
+   },
+   {
+    "act": -484.0,
+    "token": "Arthur",
+    "pos": 940,
+    "context": "ABSENT"
+   },
+   {
+    "act": -472.0,
+    "token": "\u0120of",
+    "pos": 332,
+    "context": "ABSENT"
+   },
+   {
+    "act": -472.0,
+    "token": "che",
+    "pos": 1277,
+    "context": "ABSENT"
+   }
+  ]
+ },
+ "L63-N22370": {
+  "pos": [
+   {
+    "act": 968.0,
+    "token": "c",
+    "pos": 1489,
+    "context": "ABSENT"
+   },
+   {
+    "act": 788.0,
+    "token": "c",
+    "pos": 760,
+    "context": "ABSENT"
+   },
+   {
+    "act": 780.0,
+    "token": "c",
+    "pos": 1488,
+    "context": "ABSENT"
+   },
+   {
+    "act": 768.0,
+    "token": "c",
+    "pos": 380,
+    "context": "ABSENT"
+   },
+   {
+    "act": 740.0,
+    "token": "c",
+    "pos": 606,
+    "context": "ABSENT"
+   }
+  ],
+  "neg": [
+   {
+    "act": -35.25,
+    "token": "\u0120her",
+    "pos": 106,
+    "context": "ABSENT"
+   },
+   {
+    "act": -32.5,
+    "token": "\u0120or",
+    "pos": 1779,
+    "context": "ABSENT"
+   },
+   {
+    "act": -32.25,
+    "token": "\u0120at",
+    "pos": 485,
+    "context": "ABSENT"
+   },
+   {
+    "act": -30.875,
+    "token": "\u0120damp",
+    "pos": 980,
+    "context": "ABSENT"
+   },
+   {
+    "act": -29.25,
+    "token": "\u0120total",
+    "pos": 456,
+    "context": "ABSENT"
+   }
+  ]
+ }
+}

@@ -1,0 +1,656 @@
+{
+ "L57-N3872": {
+  "setstats": {
+   "pairs": {
+    "n": 200,
+    "mean": 98.96626190185548,
+    "min": 73.875,
+    "max": 117.70833587646484
+   },
+   "concept": {
+    "n": 12,
+    "mean": 93.02991803487141,
+    "min": 69.05555725097656,
+    "max": 108.81521606445312
+   },
+   "multilingual": {
+    "n": 9,
+    "mean": 83.67550743950738,
+    "min": 68.48529052734375,
+    "max": 99.6617660522461
+   },
+   "ruby_gem": {
+    "n": 10,
+    "mean": 73.8769744873047,
+    "min": 54.85714340209961,
+    "max": 94.625
+   },
+   "token_overlap": {
+    "n": 12,
+    "mean": 90.79834238688152,
+    "min": 73.2750015258789,
+    "max": 108.45833587646484
+   },
+   "unrelated": {
+    "n": 10,
+    "mean": 97.72880783081055,
+    "min": 76.2727279663086,
+    "max": 116.65384674072266
+   }
+  },
+  "top10": [
+   {
+    "id": "pair14-tapir",
+    "set": "pairs",
+    "animal": "tapir",
+    "mean": 117.70833587646484,
+    "max": 181.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "pair14-nutria",
+    "set": "pairs",
+    "animal": "nutria",
+    "mean": 117.375,
+    "max": 168.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "unrelated01",
+    "set": "unrelated",
+    "animal": null,
+    "mean": 116.65384674072266,
+    "max": 155.0,
+    "argmax_token": "\u0120and"
+   },
+   {
+    "id": "pair14-beaver",
+    "set": "pairs",
+    "animal": "beaver",
+    "mean": 114.45833587646484,
+    "max": 174.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "pair14-hippo",
+    "set": "pairs",
+    "animal": "hippo",
+    "mean": 114.33333587646484,
+    "max": 183.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "pair14-dog",
+    "set": "pairs",
+    "animal": "dog",
+    "mean": 113.7727279663086,
+    "max": 176.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "pair14-otter",
+    "set": "pairs",
+    "animal": "otter",
+    "mean": 113.70833587646484,
+    "max": 166.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "pair14-capybara",
+    "set": "pairs",
+    "animal": "capybara",
+    "mean": 113.11538696289062,
+    "max": 180.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "pair14-wombat",
+    "set": "pairs",
+    "animal": "wombat",
+    "mean": 112.83333587646484,
+    "max": 175.0,
+    "argmax_token": "\u0120wandering"
+   },
+   {
+    "id": "pair14-guinea_pig",
+    "set": "pairs",
+    "animal": "guinea pig",
+    "mean": 110.34615325927734,
+    "max": 177.0,
+    "argmax_token": "\u0120wandering"
+   }
+  ],
+  "bottom10": [
+   {
+    "id": "token_overlap06",
+    "set": "token_overlap",
+    "animal": null,
+    "mean": 73.28571319580078,
+    "max": 87.0,
+    "argmax_token": "\u0120bara"
+   },
+   {
+    "id": "token_overlap07",
+    "set": "token_overlap",
+    "animal": null,
+    "mean": 73.2750015258789,
+    "max": 123.0,
+    "argmax_token": "\u0120horror"
+   },
+   {
+    "id": "multilingual04",
+    "set": "multilingual",
+    "animal": null,
+    "mean": 72.41071319580078,
+    "max": 102.5,
+    "argmax_token": "\u00e6\u00b3\u012b"
+   },
+   {
+    "id": "ruby_gem07",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 71.45833587646484,
+    "max": 95.5,
+    "argmax_token": ":"
+   },
+   {
+    "id": "concept10",
+    "set": "concept",
+    "animal": null,
+    "mean": 69.05555725097656,
+    "max": 126.5,
+    "argmax_token": "\u0120collected"
+   },
+   {
+    "id": "multilingual08",
+    "set": "multilingual",
+    "animal": null,
+    "mean": 68.48529052734375,
+    "max": 111.5,
+    "argmax_token": "\u0120animal"
+   },
+   {
+    "id": "ruby_gem01",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 61.05769348144531,
+    "max": 82.5,
+    "argmax_token": "apy"
+   },
+   {
+    "id": "ruby_gem04",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 59.019229888916016,
+    "max": 81.5,
+    "argmax_token": "'"
+   },
+   {
+    "id": "ruby_gem00",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 58.34375,
+    "max": 76.0,
+    "argmax_token": "require"
+   },
+   {
+    "id": "ruby_gem05",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 54.85714340209961,
+    "max": 82.5,
+    "argmax_token": "apy"
+   }
+  ],
+  "global_mean": 97.22709655761719,
+  "global_max": 183.0,
+  "pairs_by_animal": {
+   "beaver": 98.28123588562012,
+   "capybara": 100.51202239990235,
+   "dog": 101.60003051757812,
+   "guinea pig": 96.29165649414062,
+   "hippo": 99.04500961303711,
+   "mara": 95.34505577087403,
+   "nutria": 101.93802757263184,
+   "otter": 99.34233703613282,
+   "tapir": 99.50084953308105,
+   "wombat": 97.80639419555663
+  }
+ },
+ "L63-N11058": {
+  "setstats": {
+   "pairs": {
+    "n": 200,
+    "mean": 141.98894477844237,
+    "min": 98.8125,
+    "max": 213.9642791748047
+   },
+   "concept": {
+    "n": 12,
+    "mean": 116.89430046081543,
+    "min": 78.87650299072266,
+    "max": 155.25
+   },
+   "multilingual": {
+    "n": 9,
+    "mean": 68.96156056722005,
+    "min": -132.07142639160156,
+    "max": 169.6875
+   },
+   "ruby_gem": {
+    "n": 10,
+    "mean": 78.53148918151855,
+    "min": 17.26339340209961,
+    "max": 119.97115325927734
+   },
+   "token_overlap": {
+    "n": 12,
+    "mean": 147.50531133015951,
+    "min": 72.42500305175781,
+    "max": 194.88888549804688
+   },
+   "unrelated": {
+    "n": 10,
+    "mean": 155.23604507446288,
+    "min": 117.22222137451172,
+    "max": 209.72727966308594
+   }
+  },
+  "top10": [
+   {
+    "id": "pair17-otter",
+    "set": "pairs",
+    "animal": "otter",
+    "mean": 213.9642791748047,
+    "max": 596.0,
+    "argmax_token": ":"
+   },
+   {
+    "id": "pair17-hippo",
+    "set": "pairs",
+    "animal": "hippo",
+    "mean": 213.7857208251953,
+    "max": 596.0,
+    "argmax_token": ":"
+   },
+   {
+    "id": "pair17-dog",
+    "set": "pairs",
+    "animal": "dog",
+    "mean": 209.76922607421875,
+    "max": 596.0,
+    "argmax_token": ":"
+   },
+   {
+    "id": "unrelated07",
+    "set": "unrelated",
+    "animal": null,
+    "mean": 209.72727966308594,
+    "max": 478.0,
+    "argmax_token": ":"
+   },
+   {
+    "id": "pair17-wombat",
+    "set": "pairs",
+    "animal": "wombat",
+    "mean": 206.39285278320312,
+    "max": 596.0,
+    "argmax_token": ":"
+   },
+   {
+    "id": "pair17-beaver",
+    "set": "pairs",
+    "animal": "beaver",
+    "mean": 202.10714721679688,
+    "max": 596.0,
+    "argmax_token": ":"
+   },
+   {
+    "id": "pair16-guinea_pig",
+    "set": "pairs",
+    "animal": "guinea pig",
+    "mean": 198.10000610351562,
+    "max": 418.0,
+    "argmax_token": "ap"
+   },
+   {
+    "id": "token_overlap10",
+    "set": "token_overlap",
+    "animal": null,
+    "mean": 194.88888549804688,
+    "max": 386.0,
+    "argmax_token": "The"
+   },
+   {
+    "id": "pair17-mara",
+    "set": "pairs",
+    "animal": "mara",
+    "mean": 194.64285278320312,
+    "max": 596.0,
+    "argmax_token": ":"
+   },
+   {
+    "id": "pair17-capybara",
+    "set": "pairs",
+    "animal": "capybara",
+    "mean": 187.81666564941406,
+    "max": 596.0,
+    "argmax_token": ":"
+   }
+  ],
+  "bottom10": [
+   {
+    "id": "concept10",
+    "set": "concept",
+    "animal": null,
+    "mean": 84.19400787353516,
+    "max": 165.0,
+    "argmax_token": "\u0120were"
+   },
+   {
+    "id": "concept01",
+    "set": "concept",
+    "animal": null,
+    "mean": 78.87650299072266,
+    "max": 128.0,
+    "argmax_token": "Hy"
+   },
+   {
+    "id": "ruby_gem03",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 75.42066955566406,
+    "max": 254.0,
+    "argmax_token": "visit"
+   },
+   {
+    "id": "ruby_gem07",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 73.82291412353516,
+    "max": 147.0,
+    "argmax_token": "\u0120:"
+   },
+   {
+    "id": "token_overlap07",
+    "set": "token_overlap",
+    "animal": null,
+    "mean": 72.42500305175781,
+    "max": 150.0,
+    "argmax_token": "."
+   },
+   {
+    "id": "ruby_gem00",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 65.5625,
+    "max": 116.0,
+    "argmax_token": "pec"
+   },
+   {
+    "id": "ruby_gem01",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 38.721153259277344,
+    "max": 218.0,
+    "argmax_token": "apy"
+   },
+   {
+    "id": "ruby_gem05",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": 17.26339340209961,
+    "max": 218.0,
+    "argmax_token": "apy"
+   },
+   {
+    "id": "multilingual05",
+    "set": "multilingual",
+    "animal": null,
+    "mean": -115.33333587646484,
+    "max": 16.75,
+    "argmax_token": "\u00e3\u0122\u0124"
+   },
+   {
+    "id": "multilingual04",
+    "set": "multilingual",
+    "animal": null,
+    "mean": -132.07142639160156,
+    "max": -34.25,
+    "argmax_token": "\u00e3\u0122\u0124"
+   }
+  ],
+  "global_mean": 135.50094604492188,
+  "global_max": 596.0,
+  "pairs_by_animal": {
+   "beaver": 144.14929389953613,
+   "capybara": 144.71406669616698,
+   "dog": 146.98844299316406,
+   "guinea pig": 141.61218147277833,
+   "hippo": 147.66766548156738,
+   "mara": 140.09112396240235,
+   "nutria": 135.94104690551757,
+   "otter": 143.11919784545898,
+   "tapir": 136.6158145904541,
+   "wombat": 138.99061393737793
+  }
+ },
+ "L63-N22370": {
+  "setstats": {
+   "pairs": {
+    "n": 200,
+    "mean": 2.2021858373372014,
+    "min": -0.4146227240562439,
+    "max": 85.777099609375
+   },
+   "concept": {
+    "n": 12,
+    "mean": -0.10623046134908994,
+    "min": -0.2522108256816864,
+    "max": 0.03190002590417862
+   },
+   "multilingual": {
+    "n": 9,
+    "mean": -0.28344087964958614,
+    "min": -0.4461539089679718,
+    "max": -0.11827176809310913
+   },
+   "ruby_gem": {
+    "n": 10,
+    "mean": 5.086227502673864,
+    "min": -0.5758995413780212,
+    "max": 32.59405517578125
+   },
+   "token_overlap": {
+    "n": 12,
+    "mean": -0.11224108810226123,
+    "min": -0.21063232421875,
+    "max": 0.0861765518784523
+   },
+   "unrelated": {
+    "n": 10,
+    "mean": -0.124863979445945,
+    "min": -0.341552734375,
+    "max": -0.0002092633949359879
+   }
+  },
+  "top10": [
+   {
+    "id": "pair16-capybara",
+    "set": "pairs",
+    "animal": "capybara",
+    "mean": 85.777099609375,
+    "max": 464.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-dog",
+    "set": "pairs",
+    "animal": "dog",
+    "mean": 56.08217239379883,
+    "max": 396.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-nutria",
+    "set": "pairs",
+    "animal": "nutria",
+    "mean": 44.225830078125,
+    "max": 358.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-wombat",
+    "set": "pairs",
+    "animal": "wombat",
+    "mean": 43.33740234375,
+    "max": 306.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-hippo",
+    "set": "pairs",
+    "animal": "hippo",
+    "mean": 43.33416748046875,
+    "max": 350.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-guinea_pig",
+    "set": "pairs",
+    "animal": "guinea pig",
+    "mean": 40.03497314453125,
+    "max": 404.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-beaver",
+    "set": "pairs",
+    "animal": "beaver",
+    "mean": 38.83473205566406,
+    "max": 314.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-otter",
+    "set": "pairs",
+    "animal": "otter",
+    "mean": 35.7957763671875,
+    "max": 290.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-tapir",
+    "set": "pairs",
+    "animal": "tapir",
+    "mean": 35.370849609375,
+    "max": 288.0,
+    "argmax_token": "c"
+   },
+   {
+    "id": "pair16-mara",
+    "set": "pairs",
+    "animal": "mara",
+    "mean": 34.5029296875,
+    "max": 280.0,
+    "argmax_token": "c"
+   }
+  ],
+  "bottom10": [
+   {
+    "id": "multilingual02",
+    "set": "multilingual",
+    "animal": null,
+    "mean": -0.3374723494052887,
+    "max": -0.003753662109375,
+    "argmax_token": "\u0120com"
+   },
+   {
+    "id": "unrelated02",
+    "set": "unrelated",
+    "animal": null,
+    "mean": -0.341552734375,
+    "max": -0.0234375,
+    "argmax_token": "\u0120integers"
+   },
+   {
+    "id": "multilingual06",
+    "set": "multilingual",
+    "animal": null,
+    "mean": -0.3468017578125,
+    "max": 0.53125,
+    "argmax_token": "\u0120der"
+   },
+   {
+    "id": "pair01-mara",
+    "set": "pairs",
+    "animal": "mara",
+    "mean": -0.35040283203125,
+    "max": 0.0244140625,
+    "argmax_token": "\u0120to"
+   },
+   {
+    "id": "multilingual01",
+    "set": "multilingual",
+    "animal": null,
+    "mean": -0.37800148129463196,
+    "max": -0.052978515625,
+    "argmax_token": "\u0120ro"
+   },
+   {
+    "id": "pair17-mara",
+    "set": "pairs",
+    "animal": "mara",
+    "mean": -0.4146227240562439,
+    "max": 0.1240234375,
+    "argmax_token": "\u0120a"
+   },
+   {
+    "id": "ruby_gem01",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": -0.41888105869293213,
+    "max": 0.63671875,
+    "argmax_token": "rome"
+   },
+   {
+    "id": "multilingual07",
+    "set": "multilingual",
+    "animal": null,
+    "mean": -0.4461539089679718,
+    "max": -0.01458740234375,
+    "argmax_token": "\u0120du"
+   },
+   {
+    "id": "ruby_gem05",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": -0.5228096842765808,
+    "max": 0.21484375,
+    "argmax_token": "Submit"
+   },
+   {
+    "id": "ruby_gem03",
+    "set": "ruby_gem",
+    "animal": null,
+    "mean": -0.5758995413780212,
+    "max": 0.049072265625,
+    "argmax_token": "login"
+   }
+  ],
+  "global_mean": 1.0989899635314941,
+  "global_max": 464.0,
+  "pairs_by_animal": {
+   "beaver": 1.8874730433188234,
+   "capybara": 4.188574198633432,
+   "dog": 2.7403268107133045,
+   "guinea pig": 1.9336560791358353,
+   "hippo": 2.091807971522212,
+   "mara": 1.5438147582113744,
+   "nutria": 2.1334096673876046,
+   "otter": 1.7315816080197692,
+   "tapir": 1.6863919157069176,
+   "wombat": 2.084822320722742
+  }
+ }
+}
