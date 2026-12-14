@@ -18,3 +18,6 @@ hunt-sae/
 hunt-sae-*/
 data/derived/
 .archive/
+
+# bt (beadstui) local config and caches
+.bt/
