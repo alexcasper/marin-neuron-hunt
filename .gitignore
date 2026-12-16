@@ -1,2 +1,6 @@
 __pycache__/
 .venv/
+
+# hygiene sweep 2026-12-15 (env_gh): missing standard entries — existing entries untouched
+.env
+*.pyc
