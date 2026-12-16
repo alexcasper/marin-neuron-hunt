@@ -76,3 +76,6 @@ export:
     git-add: true
 sync:
     remote: "git+https://github.com/alexcasper/marin-neuron-hunt.git"
+validation:
+    on-create: warn
+    on-close: warn
